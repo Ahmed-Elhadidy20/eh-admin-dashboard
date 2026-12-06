@@ -13,7 +13,7 @@ import { DataService } from '../core/data.service';
     </div>
     <div class="card" style="max-width: 640px">
       <h3>بيانات العرض التجريبي</h3>
-      <p class="muted small" style="margin-bottom: 12px">كل البيانات وهمية ومحفوظة في متصفحك فقط. يمكنك إعادة ضبطها لحالتها الأصلية في أي وقت قبل عرضها على عميل.</p>
+      <p class="muted small" style="margin-bottom: 12px">كل البيانات وهمية. التعديلات تُحفظ في قاعدة بيانات Firebase وتظهر على أي متصفح، وتُخزَّن نسخة محلية للعمل بدون إنترنت. يمكنك إعادة ضبطها لحالتها الأصلية في أي وقت قبل عرضها على عميل.</p>
       <button class="btn danger" (click)="reset()">إعادة ضبط البيانات التجريبية</button>
     </div>
   `,
